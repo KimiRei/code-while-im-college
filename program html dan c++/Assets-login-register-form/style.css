@@ -1,0 +1,48 @@
+/* ===== Google Font Import - Poformsins ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', Sans-Serif;
+} 
+
+:root {
+  --color-blue: #4070f4;
+  --color-white: #ffffff;
+  --color-black: #343434;
+  --color-gray: #cfcfcf;
+}
+
+body{
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-blue);
+}
+.container{
+  width: 500px;
+  background-color: var(--color-white);
+  border-radius: 10px;
+  margin: auto 40px;
+  overflow: hidden;
+}
+/* Start Container Form Login*/
+.container .form-login{
+  height: 440px;
+  max-width: 100%;
+  width: 100%;
+  padding: 30px;
+}
+/* End Container Form Login*/
+
+/* Title */
+.container .form .title{
+  font-size: 27px;
+  font-weight: 600;
+  display: flex;
+  justify-items: center;
+}
+
+/* Start Input Form*/

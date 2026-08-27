@@ -1,0 +1,12 @@
+# Hasil kompilasi
+*.exe
+*.out
+
+# File sementara dari Code Runner/editor
+tempCodeRunnerFile.*
+.vscode/
+
+# File latihan yang masih kosong
+inibaru.cpp
+linkedlist.cpp
+New Text Document.txt

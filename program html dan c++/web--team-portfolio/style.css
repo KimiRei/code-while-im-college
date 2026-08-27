@@ -1,0 +1,316 @@
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font-family: "Ubuntu";
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+body {
+  background-image: url(./assets/img/web-background/hehe.png);
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+
+:root {
+  --color-blue: #9eb8d9;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h2 {
+  font-size: 3rem;
+}
+
+h1 {
+  font-size: 5rem;
+}
+
+h3 {
+  font-size: 1rem;
+}
+
+section {
+  margin: 180px 0px;
+  position: relative;
+}
+
+.sect-title {
+  text-align: center;
+}
+
+/* navbar start */
+nav {
+  height: 8rem;
+  position: fixed;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: grid;
+  place-items: center;
+  background: white;
+  border-bottom: 2px solid var(--color-blue);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+
+
+.logo {
+  font-size: 60px;
+  margin-left: 350px;
+  color: var(--color-blue);
+  text-decoration: none !important;
+}
+
+.nav-links {
+  margin-left: 390px;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: black;
+}
+
+.nav-links a:hover {
+  color: var(--color-blue);
+}
+
+/* navbar end */
+
+/* Header start */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin: 20px 20px;
+}
+
+#text-container {
+  width: 500px;
+}
+
+#photo-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.team-member {
+  width: 670px;
+  height: 450px;
+  background-image: url(./assets/img/team-member/team.png);
+  background-size: cover;
+
+}
+
+.text-marg {
+  margin: 5px 0px;
+}
+
+#contact-btn {
+  margin-top: 55px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+#text-contact-btn {
+  background-color: var(--color-blue);
+  width: fit-content;
+  padding: 1rem;
+  border-radius: 20%;
+  color: white;
+}
+
+.wicoders {
+  color: var(--color-blue);
+}
+
+.name {
+  text-align: center;
+  transform: translateY(1900%);
+}
+
+.role {
+  text-align: center;
+  transform: translateY(1950%);
+  font-size: 1em;
+}
+
+.svg {
+  position: absolute;
+  width: 730px;
+  z-index: -1;
+  left: 0;
+
+}
+
+.name-container {
+  display: flex;
+  position: relative;
+  text-align: center;
+  margin-left: 60px;
+}
+
+.vandi,.william,.kimi {
+  transform: translateY(1200%);
+}
+
+.william {
+  margin: 0px 20px;
+}
+
+/* Header end */
+#abt-img {
+  background-image: url(./assets/img/team-member/about.png);
+  width: 670px;
+  height: 450px;
+  background-size: cover;
+}
+
+#text-box {
+  width: 25rem;
+}
+/* about start */
+
+/* about end */
+
+/* Skills Start */
+
+/* Skills End */
+
+/* Project Start */
+
+/* Project End */
+
+/* Contact Start */
+
+/* Contact End */

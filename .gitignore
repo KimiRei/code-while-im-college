@@ -1,0 +1,29 @@
+# IDE and local machine settings
+.vscode/
+**/.git/
+**/.git-local-backup/
+**/nbproject/private/
+**/private.properties
+**/private.xml
+
+# Build and compiled output
+build/
+**/build/
+dist/
+**/dist/
+*.class
+*.pyc
+__pycache__/
+*.exe
+*.out
+tempCodeRunnerFile.*
+
+# Archives and generated packages
+*.rar
+*.zip
+*.jar
+
+# Personal documents and sensitive exports
+*.pdf
+CV.pdf
+*jadwal*
